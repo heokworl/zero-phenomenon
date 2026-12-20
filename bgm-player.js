@@ -2,7 +2,7 @@
 if(document.getElementById('zpb-music'))return;
 const host=document.createElement('div');host.id='zpb-music';document.body.append(host);
 const root=host.attachShadow({mode:'open'});
-root.innerHTML=`<style>
+root.innerHTML=`<link rel="stylesheet" href="fonts.css?v=1"><style>
 :host{position:fixed;left:max(18px,env(safe-area-inset-left));bottom:max(18px,env(safe-area-inset-bottom));z-index:30;display:block;width:196px;color:#dbe8ed;font-family:system-ui,-apple-system,"Noto Sans KR",sans-serif}
 *{box-sizing:border-box}button{display:flex;align-items:center;gap:11px;width:100%;min-height:48px;padding:9px 13px;border:1px solid #4b6875;border-radius:9px;background:#101a22f2;color:inherit;text-align:left;cursor:pointer;box-shadow:0 6px 24px #0006;backdrop-filter:blur(12px);transition:border-color .18s,background .18s}
 button:hover{border-color:#7ec9d5;background:#192b35}button:focus-visible{outline:2px solid #79d9e7;outline-offset:4px}button[aria-pressed="true"]{border-color:#65cbd9;background:#112630f5}
